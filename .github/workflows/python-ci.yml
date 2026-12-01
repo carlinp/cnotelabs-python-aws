@@ -17,4 +17,4 @@ jobs:
         run: python3 --version
 
       - name: Execute Python
-        run: python3 -c "print('CNOTE Labs Python CI successful')"
+        run: python3 -c "assert False, 'Intentional governance test'"
